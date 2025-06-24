@@ -1,3 +1,7 @@
+> [!NOTE]
+> There will hopefully be changes merged to [rmapi](https://github.com/ddvk/rmapi) soon to enable my ideal case layed out below.
+> Keep an eye on this repo and wiki if that method interests you.
+
 ### Why Ephemeris Doesn't Solve This
 
 There are a few ways to sync content to reMarkable tablets, and they have their compromises. I didn't want to pick a specific method, nor reinvent the wheel, so I've left this to the users to decide for themselves. I'll outline the options I've looked at so far, what I think my ideal solution would be, and what I'm doing currently myself.
