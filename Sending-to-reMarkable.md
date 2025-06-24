@@ -1,5 +1,5 @@
 > [!NOTE]
-> There will hopefully be changes merged to [rmapi](https://github.com/ddvk/rmapi) soon to enable my ideal case layed out below.
+> There will hopefully be changes merged to [rmapi](https://github.com/ddvk/rmapi) soon to enable my ideal case outlined below.
 > Keep an eye on this repo and wiki if that method interests you.
 
 ### Why Ephemeris Doesn't Solve This
