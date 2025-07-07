@@ -15,7 +15,7 @@ Cons:
 
 - Requires using either reMarkable's cloud, or your own [rmfakecloud](https://github.com/ddvk/rmfakecloud) instance.
 
-This is the option I moved to after contributing PDF replacement support to rmapi. I've added a Docker image that bundles Ephemeris and the rmapi binary. Here's the post-hook I'm using:
+This is the option I moved to after contributing PDF replacement support to rmapi. I've added a Docker image that bundles Ephemeris and the rmapi binary: `ghcr.io/rmitchellscott/ephemeris:rmapi` or `ghcr.io/rmitchellscott/ephemeris:1.5.2-rmapi` if you want to pin to a specific version. Here's the post-hook I'm using:
 
 `APP_POST_HOOK=rmapi put --content-only output/ephemeris.pdf`
 
